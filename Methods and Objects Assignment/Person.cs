@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Methods_and_Objects_Assignment
 {
-    public class Person //A clall call Person
+    public class Person //class call Person
     {
         // Add two properties,each data type string
         //one called FirsName. the other LastName
